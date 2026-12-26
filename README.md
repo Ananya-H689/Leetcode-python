@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Ananya-H689/leetcode-python/tree/main/0001-two-sum/) | Easy |
+| [0066-plus-one](https://github.com/Ananya-H689/leetcode-python/tree/main/0066-plus-one/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Ananya-H689/leetcode-python/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -16,4 +17,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Ananya-H689/leetcode-python/tree/main/0001-two-sum/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0066-plus-one](https://github.com/Ananya-H689/leetcode-python/tree/main/0066-plus-one/) | Easy |
 <!---LeetCode Topics End-->
